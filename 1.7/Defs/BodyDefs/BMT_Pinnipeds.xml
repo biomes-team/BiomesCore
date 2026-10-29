@@ -2,7 +2,7 @@
 <Defs>
 	<BodyDef>
 		<defName>BMT_PinnipedBody</defName>
-		<label>fish</label>
+		<label>pinniped</label>
 		<corePart>
 		  <def>Body</def>
 		  <height>Middle</height>
