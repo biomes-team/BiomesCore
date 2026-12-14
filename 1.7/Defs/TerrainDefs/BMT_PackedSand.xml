@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<TerrainDef ParentName="FloorBase">
+		<defName>BMT_PackedSand</defName>
+		<label>hard-packed sand</label>
+		<description>A rough terrain of hard-packed sand. It's better than normal sand for walking on, but it's still a bit dirty.</description>
+		<texturePath>BiomesCore_Terrain/Surfaces/BuildableSand</texturePath>
+		<!-- <pollutedTexturePath>BMT_Caverns/Terrains/GlacialIce</pollutedTexturePath> -->
+		<!-- Vanilla Pollution Stone -->
+		<pollutionOverlayTexturePath>Terrain/Surfaces/PollutionSand</pollutionOverlayTexturePath>
+		<pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughLinearAdd</pollutionShaderType>
+		<pollutionColor>(1, 1, 1, 0.25)</pollutionColor>
+		<pollutionOverlayScale>(0.66, 0.66)</pollutionOverlayScale>
+		<!-- Vanilla Pollution Stone -->
+		<isPaintable>false</isPaintable>
+		<edgeType>FadeRough</edgeType>
+			<renderPrecedence>350</renderPrecedence>
+			<pathCost>3</pathCost>
+		<statBases>
+			<WorkToBuild>1100</WorkToBuild>
+			<Beauty>0</Beauty>
+			<BeautyOutdoors>0</BeautyOutdoors>
+			<CleaningTimeFactor>1.5</CleaningTimeFactor>
+			<Cleanliness>0</Cleanliness>
+		</statBases>
+		<costList>
+			<BMT_SandBlock>5</BMT_SandBlock>
+		</costList>
+		<affordances>
+			<li>Light</li>
+			<li>Medium</li>
+			<li>Heavy</li>
+		</affordances>
+		<generatedFilth>Filth_Sand</generatedFilth>
+		<fertility>0</fertility>
+		<takeFootprints>false</takeFootprints>
+		<constructionSkillPrerequisite>1</constructionSkillPrerequisite>
+    <tools>
+      <li>
+        <label>sand</label>
+        <capacities>
+          <li>KickMaterialInEyes</li>
+        </capacities>
+        <hediff>SandInEyes</hediff>
+        <cooldownTime>1.5</cooldownTime>
+      </li>
+    </tools>
+	</TerrainDef>
+</Defs>
