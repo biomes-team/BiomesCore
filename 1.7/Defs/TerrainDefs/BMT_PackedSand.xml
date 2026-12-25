@@ -31,6 +31,9 @@
 			<li>Medium</li>
 			<li>Heavy</li>
 		</affordances>
+		<filthAcceptanceMask>
+			<li>Unnatural</li>
+		</filthAcceptanceMask>
 		<generatedFilth>Filth_Sand</generatedFilth>
 		<fertility>0</fertility>
 		<takeFootprints>false</takeFootprints>

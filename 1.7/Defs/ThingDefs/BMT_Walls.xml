@@ -452,4 +452,196 @@
 			</li>
 		</damageMultipliers>
 	</ThingDef>
+
+
+	<ThingDef ParentName="StoneBlocksBase">
+		<defName>BMT_BlocksCoral</defName>
+		<label>coral blocks</label>
+		<description>Blocks of solid coral.</description>
+		<graphicData>
+			<color>(250,180,147)</color>
+		</graphicData>
+		<statBases>
+			<Beauty>1.35</Beauty>
+			<Mass>1.0</Mass>
+		</statBases>
+		<stuffProps>
+			<color>(250,180,147)</color>
+			<soundImpactBullet>BulletImpact_Ground</soundImpactBullet>
+			<soundMeleeHitSharp>MeleeHit_Stone</soundMeleeHitSharp>
+			<soundMeleeHitBlunt>MeleeHit_Stone</soundMeleeHitBlunt>
+			<soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Stone</soundImpactMelee>
+			<stuffAdjective>coral</stuffAdjective>
+			<statFactors>
+				<MaxHitPoints>1.2</MaxHitPoints>
+			</statFactors>
+			<statOffsets>
+				<Beauty>1</Beauty>
+			</statOffsets>
+			<commonality>0</commonality>
+		</stuffProps>
+	</ThingDef>
+
+	<RecipeDef ParentName="MakeStoneBlocksBase">
+		<defName>BMT_Make_StoneBlocksCoral</defName>
+		<label>make coral blocks</label>
+		<description>Cuts coral chunks into usable blocks.</description>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>BMT_ChunkCoral</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>BMT_ChunkCoral</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<BMT_BlocksCoral>20</BMT_BlocksCoral>
+		</products>
+	</RecipeDef>
+	
+	<ThingDef ParentName="RockBase">
+		<defName>BMT_CoralWall</defName>
+		<label>coral</label>
+		<description>A wall of natural corals. Corals as seen by the naked eye are formed from the exoskeleton of tiny animals. These walls are quite tough.</description>
+		<graphicData>
+			<texPath>BiomesCore_Things/Natural/Linked/coral_wall_atlas</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<linkType>CornerFiller</linkType>
+			<linkFlags>
+				<li>Wall</li>
+				<li>Rock</li>
+			</linkFlags>
+			<damageData>
+				<cornerTL>Damage/Corner</cornerTL>
+				<cornerTR>Damage/Corner</cornerTR>
+				<cornerBL>Damage/Corner</cornerBL>
+				<cornerBR>Damage/Corner</cornerBR>
+				<edgeTop>Damage/Edge</edgeTop>
+				<edgeBot>Damage/Edge</edgeBot>
+				<edgeLeft>Damage/Edge</edgeLeft>
+				<edgeRight>Damage/Edge</edgeRight>
+			</damageData>
+		</graphicData>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+		</statBases>
+		<blockLight>true</blockLight>
+		<filthLeaving>Filth_RubbleRock</filthLeaving>
+		<building>
+			<isAirtight>true</isAirtight>
+			<isResourceRock>false</isResourceRock>
+			<isNaturalRock>true</isNaturalRock>
+			<claimable>false</claimable>
+			<naturalTerrain>BMT_Coral</naturalTerrain>
+			<leaveTerrain>BMT_Coral</leaveTerrain>
+			<mineableThing>BMT_ChunkCoral</mineableThing>
+			<mineableDropChance>0.25</mineableDropChance>
+			<!-- <mineableYield>20</mineableYield> -->
+		</building>
+		<modExtensions>
+			<li Class="BiomesCore.DefModExtensions.RockNoiseConfig">
+				<offset>0.35</offset>
+			</li>
+		</modExtensions>
+	</ThingDef>
+	
+	<ThingDef ParentName="BuildingBase">
+		<defName>BMT_CoralWallBuildable</defName>
+		<label>coral</label>
+		<description>A wall of manmade corals. Corals as seen by the naked eye are formed from the exoskeleton of tiny animals. The corals making up this wall have bleached in death.</description>
+		<graphicData>
+			<texPath>BiomesCore_Things/Natural/Linked/coral_wall_atlas</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<color>(250,180,147)</color>
+			<linkType>CornerFiller</linkType>
+			<linkFlags>
+				<li>Wall</li>
+				<li>Rock</li>
+			</linkFlags>
+			<damageData>
+				<cornerTL>Damage/Corner</cornerTL>
+				<cornerTR>Damage/Corner</cornerTR>
+				<cornerBL>Damage/Corner</cornerBL>
+				<cornerBR>Damage/Corner</cornerBR>
+				<edgeTop>Damage/Edge</edgeTop>
+				<edgeBot>Damage/Edge</edgeBot>
+				<edgeLeft>Damage/Edge</edgeLeft>
+				<edgeRight>Damage/Edge</edgeRight>
+			</damageData>
+		</graphicData>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+		</statBases>
+		<blockLight>true</blockLight>
+		<filthLeaving>Filth_RubbleRock</filthLeaving>
+		<uiIconPath>BiomesCore_Things/Natural/Linked/coral_wall_icon</uiIconPath>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToBuild>80</WorkToBuild>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+		</statBases>
+		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
+		<filthLeaving>Filth_RubbleRock</filthLeaving>
+		<costList>
+			<BMT_ChunkCoral>1</BMT_ChunkCoral>
+		</costList>
+		<altitudeLayer>Building</altitudeLayer>
+		<passability>Impassable</passability>
+		<blockWind>true</blockWind>
+		<castEdgeShadows>true</castEdgeShadows>
+		<fillPercent>1</fillPercent>
+		<coversFloor>true</coversFloor>
+		<drawStyleCategory>Walls</drawStyleCategory>
+		<tickerType>Never</tickerType>
+		<rotatable>false</rotatable>
+		<selectable>true</selectable>
+		<neverMultiSelect>true</neverMultiSelect>
+		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+		<holdsRoof>true</holdsRoof>
+		<designationCategory>Structure</designationCategory>
+		<uiOrder>2002</uiOrder>
+		<staticSunShadowHeight>1.0</staticSunShadowHeight>
+		<blockLight>true</blockLight>
+		<canOverlapZones>false</canOverlapZones>
+		<fertility>0</fertility>
+		<building>
+			<isAirtight>true</isAirtight>
+			<paintable>true</paintable>
+			<isInert>true</isInert>
+			<isPlaceOverableWall>true</isPlaceOverableWall>
+			<ai_chillDestination>false</ai_chillDestination>
+			<blueprintGraphicData>
+				<texPath>Things/Building/Linked/Wall_Blueprint_Atlas</texPath>
+			</blueprintGraphicData>
+			<relatedBuildCommands>
+				<li>Door</li>
+				<li>Autodoor</li>
+			</relatedBuildCommands>
+		</building>
+		<comps>
+			<li Class="CompProperties_MeditationFocus">
+				<statDef>MeditationFocusStrength</statDef>
+				<focusTypes>
+					<li>Minimal</li>
+				</focusTypes>
+			</li>
+		</comps>
+		<damageMultipliers>
+			<li>
+				<damageDef>Bomb</damageDef>
+				<multiplier>3</multiplier>
+			</li>
+			<li>
+				<damageDef>Thump</damageDef>
+				<multiplier>3</multiplier>
+			</li>
+		</damageMultipliers>
+	</ThingDef>
 </Defs>

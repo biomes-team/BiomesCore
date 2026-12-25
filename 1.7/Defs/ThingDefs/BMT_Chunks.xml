@@ -87,5 +87,19 @@
 		</products>
 	</RecipeDef>
 
-
+	<ThingDef ParentName="ChunkRockBase">
+		<defName>BMT_ChunkCoral</defName>
+		<label>coral chunk</label>
+		<graphicData>
+			<color>(250,180,147)</color>
+			<texPath>BiomesCore_Things/Items/Chunks/CoralChunk</texPath>
+		</graphicData>
+		<statBases>
+			<Mass>22</Mass>
+		</statBases>
+		<soundDrop>ChunkRock_Drop</soundDrop>
+		<butcherProducts>
+			<BMT_BlocksCoral>20</BMT_BlocksCoral>
+		</butcherProducts>
+	</ThingDef>
 </Defs>

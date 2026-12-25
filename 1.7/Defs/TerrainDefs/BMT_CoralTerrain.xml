@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+		<TerrainDef ParentName="NaturalTerrainBase">
+		<defName>BMT_Coral</defName>
+		<label>coral</label>
+		<description>A surface of rough corals. It is quite pretty.</description>
+		<texturePath>BiomesCore_Terrain/Surfaces/Coral</texturePath>
+		<!-- <pollutedTexturePath>BMT_Caverns/Terrains/GlacialIce</pollutedTexturePath> -->
+		<!-- Vanilla Pollution Stone -->
+		<pollutionOverlayTexturePath>Terrain/Surfaces/RoughStonePollutionOverlay</pollutionOverlayTexturePath>
+		<pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughLinearAdd</pollutionShaderType>
+		<pollutionColor>(1, 1, 1, 0.43)</pollutionColor>
+		<pollutionOverlayScale>(0.66, 0.66)</pollutionOverlayScale>
+		<!-- Vanilla Pollution Stone -->
+		<isPaintable>false</isPaintable>
+		<edgeType>FadeRough</edgeType>
+			<renderPrecedence>350</renderPrecedence>
+			<pathCost>14</pathCost>
+		<statBases>
+		  <Beauty>3</Beauty>
+		  <BeautyOutdoors>3</BeautyOutdoors>
+		</statBases>
+		<affordances>
+			<li>Light</li>
+			<li>Medium</li>
+			<li>Heavy</li>
+		</affordances>
+		<generatedFilth>Filth_RubbleRock</generatedFilth>
+		<fertility>0</fertility>
+		<takeFootprints>false</takeFootprints>
+	</TerrainDef>
+	
+	<TerrainDef ParentName="FloorBase">
+		<defName>BMT_CoralBuildable</defName>
+		<label>coral</label>
+		<description>A manmade surface of rough corals. It is quite pretty but harder to clean.</description>
+		<texturePath>BiomesCore_Terrain/Surfaces/Coral</texturePath>
+		<!-- <pollutedTexturePath>BMT_Caverns/Terrains/GlacialIce</pollutedTexturePath> -->
+		<!-- Vanilla Pollution Stone -->
+		<pollutionOverlayTexturePath>Terrain/Surfaces/RoughStonePollutionOverlay</pollutionOverlayTexturePath>
+		<pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughLinearAdd</pollutionShaderType>
+		<pollutionColor>(1, 1, 1, 0.43)</pollutionColor>
+		<pollutionOverlayScale>(0.66, 0.66)</pollutionOverlayScale>
+		<!-- Vanilla Pollution Stone -->
+		<isPaintable>false</isPaintable>
+		<edgeType>FadeRough</edgeType>
+			<renderPrecedence>350</renderPrecedence>
+			<pathCost>14</pathCost>
+		<statBases>
+			<WorkToBuild>1100</WorkToBuild>
+			<Beauty>3</Beauty>
+			<BeautyOutdoors>3</BeautyOutdoors>
+			<CleaningTimeFactor>1.25</CleaningTimeFactor>
+			<Cleanliness>0</Cleanliness>
+		</statBases>
+		<costList>
+			<BMT_BlocksCoral>5</BMT_BlocksCoral>
+		</costList>
+		<affordances>
+			<li>Light</li>
+			<li>Medium</li>
+			<li>Heavy</li>
+		</affordances>
+		<fertility>0</fertility>
+		<takeFootprints>false</takeFootprints>
+		<constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+	</TerrainDef>
+</Defs>
