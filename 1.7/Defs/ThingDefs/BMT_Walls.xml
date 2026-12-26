@@ -537,7 +537,7 @@
 		<building>
 			<isAirtight>true</isAirtight>
 			<isResourceRock>false</isResourceRock>
-			<isNaturalRock>true</isNaturalRock>
+			<isNaturalRock>false</isNaturalRock>
 			<claimable>false</claimable>
 			<naturalTerrain>BMT_Coral</naturalTerrain>
 			<leaveTerrain>BMT_Coral</leaveTerrain>
