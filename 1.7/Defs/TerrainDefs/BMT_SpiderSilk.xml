@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <TerrainDef  ParentName="FloorBase">
+    <defName>BMT_SpiderwebFloor</defName>
+    <label>spiderweb</label>
+    <renderPrecedence>250</renderPrecedence>
+    <description>Web flooring made from spider silk. It is sticky and hard to walk on unless you're a spiderfolk. While largely sterile, filth clings to it, making it harder to clean.</description>
+    <texturePath>BiomesCore_Terrain/Surfaces/SpiderWeb</texturePath>
+    <pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughSoftLight</pollutionShaderType>
+    <pollutionOverlayTexturePath>Terrain/Surfaces/PollutionMossy</pollutionOverlayTexturePath>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <WorkToBuild>105</WorkToBuild>
+      <Beauty>2</Beauty>
+	  <CleaningTimeFactor>1.5</CleaningTimeFactor>
+	  <Cleanliness>0.5</Cleanliness>
+    </statBases>
+    <costList>
+      <BMT_SpiderSilk>3</BMT_SpiderSilk>
+    </costList>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+  </TerrainDef>
+</Defs>

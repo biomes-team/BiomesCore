@@ -700,7 +700,7 @@
 		<fertility>0</fertility>
 		<building>
 			<isAirtight>true</isAirtight>
-			<paintable>false</paintable>
+			<paintable>true</paintable>
 			<isInert>true</isInert>
 			<isPlaceOverableWall>true</isPlaceOverableWall>
 			<ai_chillDestination>false</ai_chillDestination>
@@ -730,5 +730,6 @@
 				<multiplier>3</multiplier>
 			</li>
 		</damageMultipliers>
+		<constructionSkillPrerequisite>3</constructionSkillPrerequisite>
 	</ThingDef>
 </Defs>
