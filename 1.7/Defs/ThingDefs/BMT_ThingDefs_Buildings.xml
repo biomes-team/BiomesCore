@@ -175,7 +175,7 @@
  		<ThingDef ParentName="BuildingBase">
 		<defName>BMT_LavaGenerator</defName>
 		<label>lava generator</label>
-		<description>Produces electricity from the intense heat of lava and magma. It pipes must be placed within the molten rock to function. If lava generators are placed too close together, the turbulence they generate will interfere and reduce power generation.</description>
+		<description>Produces electricity from the intense heat of lava and magma. Its pipes must be placed within the molten rock to function. If lava generators are placed too close together, the turbulence they generate will interfere and reduce power generation.</description>
 		<thingClass>Building</thingClass>
 		<drawerType>MapMeshAndRealTime</drawerType>
 		<graphicData>
