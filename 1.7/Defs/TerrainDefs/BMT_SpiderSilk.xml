@@ -9,6 +9,7 @@
     <pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughSoftLight</pollutionShaderType>
     <pollutionOverlayTexturePath>Terrain/Surfaces/PollutionMossy</pollutionOverlayTexturePath>
     <isPaintable>true</isPaintable>
+    <pathCost>15</pathCost>
     <statBases>
       <WorkToBuild>105</WorkToBuild>
       <Beauty>2</Beauty>

@@ -218,7 +218,7 @@
 		<comps>
 			<li Class="CompProperties_Power">
 				<compClass>BiomesCore.CompPowerPlantLava</compClass>
-				<basePowerConsumption>-2000</basePowerConsumption>
+				<basePowerConsumption>-4000</basePowerConsumption>
 				<transmitsPower>true</transmitsPower>
 				<soundAmbientProducingPower></soundAmbientProducingPower>
 			</li>
