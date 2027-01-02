@@ -193,6 +193,7 @@
 				<rectW>(1.25,0.2,3.5,4.7)</rectW>
 			</damageData>
 		</graphicData>
+		<defaultPlacingRot>East</defaultPlacingRot>
 		<size>(3,4)</size>
 		<castEdgeShadows>false</castEdgeShadows>
 		<staticSunShadowHeight>0</staticSunShadowHeight>
